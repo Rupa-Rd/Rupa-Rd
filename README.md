@@ -1,10 +1,11 @@
 ![GitHub Readme greeting](https://github.com/Rupa-Rd/Rupa-Rd/assets/102663541/3bfd21ab-efac-45c9-83aa-871d9a0360f8)
 
 # About Me
-I am a
-- [x] Dedicated Computer Science student at SRM Institute of Science and Technology
-- [x] Passionate Open-source contributor and a project admin at Vinyasa Summer of Code 2024
-- [x] Creative Full stack(MERN) and Generative AI developer
+I build AI-powered solutions, explore emerging AI architectures, and enjoy turning complex technical ideas into practical, understandable solutions.
+
+Currently an AI Engineer at Tata Consultancy Services (TCS), working at the intersection of AI, enterprise use cases, technical problem-solving, and customer-facing innovation.
+
+I'm particularly interested in building intelligent systems that go beyond demos — systems that understand context, solve real business problems, and create meaningful impact.
 
 <!-- Tech Stacks -->
 # Tech Stack
@@ -60,5 +61,5 @@ I am a
 ![](https://github-readme-streak-stats.herokuapp.com/?user=Rupa-Rd&theme=react&hide_border=false)
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=Rupa-Rd&theme=react&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Rupa-Rd&theme=gitdimmed&no-frame=false&no-bg=true&margin-w=4)
+<!-- ## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=Rupa-Rd&theme=gitdimmed&no-frame=false&no-bg=true&margin-w=4) -->
